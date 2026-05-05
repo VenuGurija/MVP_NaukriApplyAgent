@@ -1,0 +1,14 @@
+# Virtual Environment
+napplya/
+
+# User Data & Snapshots
+napplya_user_data/
+errors/
+logs/
+
+# Secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
